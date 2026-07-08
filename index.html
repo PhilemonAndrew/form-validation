@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang='en'>
+
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width,initial-scale=1.0'>
+    <title>Job Application Portal</title>
+    <link rel='stylesheet' href='css/style.css'>
+</head>
+
+<body>
+    <div class='wrapper'>
+        <div class='card'>
+            <h1>Employee Registration</h1>
+            <p>Complete the form below.</p>
+            <form id='form' novalidate>
+                <div class='grid'>
+                    <div class='field'><label>Full Name</label><input id='fullname'><small></small></div>
+                    <div class='field'><label>Email</label><input id='email' type='email'><small></small></div>
+                    <div class='field'><label>Phone</label><input id='phone'><small></small></div>
+                    <div class='field'><label>Position</label><select id='position'>
+                            <option value=''>Select Position</option>
+                            <option>Frontend Developer</option>
+                            <option>Backend Developer</option>
+                            <option>UI/UX Designer</option>
+                        </select><small></small></div>
+                    <div class='field full'><label>About You</label><textarea id='about'
+                            rows='4'></textarea><small></small></div>
+                </div>
+                <div class='buttons'>
+                    <button type='submit'>Submit</button>
+                    <button type='button' id='clearSession'>Clear Session</button>
+                </div>
+            </form>
+            <div id='msg'></div>
+        </div>
+
+        <div class='card' id='resultCard'>
+            <h2>Submitted Information</h2>
+            <div class='info'><strong>Full Name:</strong> <span id='v_fullname'></span></div>
+            <div class='info'><strong>Email:</strong> <span id='v_email'></span></div>
+            <div class='info'><strong>Phone:</strong> <span id='v_phone'></span></div>
+            <div class='info'><strong>Position:</strong> <span id='v_position'></span></div>
+            <div class='info'><strong>About:</strong> <span id='v_about'></span></div>
+        </div>
+    </div>
+    <script src='js/script.js'></script>
+</body>
+
+</html>
